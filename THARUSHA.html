@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Gadget Store</title>
+
+<style>
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f1f5f9;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(135deg,#2563eb,#1e3a8a);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+/* NAVBAR */
+
+nav{
+    background:#111827;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#60a5fa;
+}
+
+/* CATEGORY */
+
+.category{
+    padding:40px;
+}
+
+.category h2{
+    margin-bottom:25px;
+    color:#1e3a8a;
+    font-size:32px;
+}
+
+/* PRODUCTS */
+
+.products{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+/* CARD */
+
+.card{
+    background:white;
+    width:280px;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0px 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px 15px 5px;
+}
+
+.price{
+    color:#16a34a;
+    font-size:22px;
+    font-weight:bold;
+    padding-left:15px;
+}
+
+/* BUTTON */
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    margin:15px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Tech Gadget Store</h1>
+    <p>Best Devices Collection</p>
+</header>
+
+<nav>
+    <a href="#">Phones</a>
+    <a href="#">Laptops</a>
+    <a href="#">Audio</a>
+    <a href="#">Smartwatches</a>
+</nav>
+
+<!-- PHONES -->
+
+<section class="category">
+
+<h2>📱 Phones</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=800">
+        <h3>iPhone 16</h3>
+        <p class="price">$100</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?q=80&w=800">
+        <h3>iPhone 12 Pro</h3>
+        <p class="price">$850</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=800">
+        <h3>iPhone 17 Pro Max</h3>
+        <p class="price">$1200</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</section>
+
+<!-- LAPTOPS -->
+
+<section class="category">
+
+<h2>💻 Laptops</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://i5.walmartimages.com/asr/450a39cd-f71b-42a1-8351-4a01c20dc3b7.2e9817c8b13b888b0b67f67ec743edc6.jpeg">
+        <h3>MacBook Air</h3>
+        <p class="price">$1500</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?q=80&w=800">
+        <h3>ASUS ROG</h3>
+        <p class="price">$1800</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?q=80&w=800">
+        <h3>Dell XPS</h3>
+        <p class="price">$1400</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</section>
+
+<!-- AUDIO & HEADPHONES -->
+
+<section class="category">
+
+<h2>🎧 Audio & Headphones</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?q=80&w=800">
+        <h3>AirPods Pro</h3>
+        <p class="price">$299</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?q=80&w=800">
+        <h3>Sony WH-1000XM5</h3>
+        <p class="price">$399</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=800">
+        <h3>JBL Tune 770NC</h3>
+        <p class="price">$199</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</section>
+
+<!-- SMARTWATCHES -->
+
+<section class="category">
+
+<h2>⌚ Smartwatches</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=800">
+        <h3>Apple Watch Ultra</h3>
+        <p class="price">$799</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=800">
+        <h3>Samsung Galaxy Watch 7</h3>
+        <p class="price">$450</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+        <img src="https://lifemobile.lk/wp-content/uploads/2025/02/watch-12.jpg">
+        <h3>Huawei GT 5</h3>
+        <p class="price">$320</p>
+        <button>Buy Now</button>
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+    <p>© 2026 Tech Gadget Store</p>
+</footer>
+
+</body>
+</html>
